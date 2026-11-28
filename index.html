@@ -380,14 +380,16 @@
       border-color: var(--teal);
     }
 
-    .about-card {
+    .about-card,
+    .course-card {
       padding: 0;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
 
-    .about-photo {
+    .about-photo,
+    .course-photo {
       width: 100%;
       height: 175px;
       object-fit: cover;
@@ -395,17 +397,29 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .about-body {
-      padding: 1.4rem 1.5rem 1.55rem;
+    .course-photo {
+      height: 155px;
     }
 
-    .about-body h3 {
+    .about-body,
+    .course-body {
+      padding: 1.4rem 1.5rem 1.55rem;
+      flex: 1;
+    }
+
+    .course-body {
+      padding: 1.25rem 1.35rem 1.4rem;
+    }
+
+    .about-body h3,
+    .course-body h3 {
       font-size: 1.12rem;
       font-weight: 800;
       margin-bottom: 0.45rem;
     }
 
-    .about-body p {
+    .about-body p,
+    .course-body p {
       font-size: 0.9rem;
       color: var(--muted);
     }
@@ -429,7 +443,7 @@
       letter-spacing: 0.05em;
       padding: 0.26rem 0.68rem;
       border-radius: 8px;
-      margin-bottom: 0.85rem;
+      margin-bottom: 0.7rem;
     }
 
     .lvl-kids { background: #FEF3C7; color: #B45309; }
@@ -828,7 +842,7 @@
 
         <article class="panel about-card">
           <img
-            src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+            src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=900&q=80"
             alt="Clear notes and structured study"
             class="about-photo"
           />
@@ -842,7 +856,7 @@
 
         <article class="panel about-card">
           <img
-            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&q=80"
             alt="Online teaching and guided support"
             class="about-photo"
           />
@@ -866,60 +880,109 @@
       </div>
 
       <div class="courses-grid">
-        <article class="panel">
-          <span class="level-tag lvl-kids" data-i18n="c1_tag">Primària · Kids</span>
-          <h3 data-i18n="c1_title">Primers passos amb joc i oïda</h3>
-          <p data-i18n="c1_desc">
-            Grups reduïts per a nens i nenes de primària amb cançons, fonètica, vocabulari visual i rutines orals naturals.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+            alt="Primary school kids learning English through play"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-kids" data-i18n="c1_tag">Primària · Kids</span>
+            <h3 data-i18n="c1_title">Primers passos amb joc i oïda</h3>
+            <p data-i18n="c1_desc">
+              Grups reduïts per a nens i nenes de primària amb cançons, fonètica, vocabulari visual i rutines orals naturals.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-teens" data-i18n="c2_tag">Secundària · Teens</span>
-          <h3 data-i18n="c2_title">Anglès per a joves</h3>
-          <p data-i18n="c2_desc">
-            Temes actuals, expressió oral real i consolidació de gramàtica perquè parlin anglès amb seguretat dins i fora de l'institut.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="Teenagers studying and speaking together"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-teens" data-i18n="c2_tag">Secundària · Teens</span>
+            <h3 data-i18n="c2_title">Anglès per a joves</h3>
+            <p data-i18n="c2_desc">
+              Temes actuals, expressió oral real i consolidació de gramàtica perquè parlin anglès amb seguretat dins i fora de l'institut.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-general" data-i18n="c3_tag">Joves i Adults · A1–C1</span>
-          <h3 data-i18n="c3_title">Anglès general i conversa</h3>
-          <p data-i18n="c3_desc">
-            Des de nivell inicial fins a avançat (A1–C1): millora la comprensió auditiva, amplia vocabulari i guanya fluïdesa real.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="General English and conversation group"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-general" data-i18n="c3_tag">Joves i Adults · A1–C1</span>
+            <h3 data-i18n="c3_title">Anglès general i conversa</h3>
+            <p data-i18n="c3_desc">
+              Des de nivell inicial fins a avançat (A1–C1): millora la comprensió auditiva, amplia vocabulari i guanya fluïdesa real.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-ote" data-i18n="c4_tag">Certificació Oficial</span>
-          <h3 data-i18n="c4_title">Oxford Test of English</h3>
-          <p data-i18n="c4_desc">
-            Preparació específica per a l'examen oficial OTE (i OTE for Schools): estratègies pràctiques de Speaking, Writing, Reading i Listening.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="Oxford Test of English exam preparation"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-ote" data-i18n="c4_tag">Certificació Oficial</span>
+            <h3 data-i18n="c4_title">Oxford Test of English</h3>
+            <p data-i18n="c4_desc">
+              Preparació específica per a l'examen oficial OTE (i OTE for Schools): estratègies pràctiques de Speaking, Writing, Reading i Listening.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-business" data-i18n="c5_tag">Professional</span>
-          <h3 data-i18n="c5_title">Business English</h3>
-          <p data-i18n="c5_desc">
-            Correus electrònics professionals, trucades, reunions i presentacions per comunicar-te amb naturalitat en entorns laborals internacionals.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="Business English team meeting and communication"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-business" data-i18n="c5_tag">Professional</span>
+            <h3 data-i18n="c5_title">Business English</h3>
+            <p data-i18n="c5_desc">
+              Correus electrònics professionals, trucades, reunions i presentacions per comunicar-te amb naturalitat en entorns laborals internacionals.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-travel" data-i18n="c6_tag">Pràctic · Multinivell</span>
-          <h3 data-i18n="c6_title">Travel &amp; Everyday English</h3>
-          <p data-i18n="c6_desc">
-            Mòduls pràctics per defensar-te en aeroports, hotels, restaurants i situacions quotidianes encara que comencis des de zero.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="Travel and everyday English by airplane"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-travel" data-i18n="c6_tag">Pràctic · Multinivell</span>
+            <h3 data-i18n="c6_title">Travel &amp; Everyday English</h3>
+            <p data-i18n="c6_desc">
+              Mòduls pràctics per defensar-te en aeroports, hotels, restaurants i situacions quotidianes encara que comencis des de zero.
+            </p>
+          </div>
         </article>
 
-        <article class="panel">
-          <span class="level-tag lvl-private" data-i18n="c7_tag">100% Personalitzat</span>
-          <h3 data-i18n="c7_title">Classes Particulars</h3>
-          <p data-i18n="c7_desc">
-            Sessions individuals a mida amb horari flexible, ritme propi i materials dissenyats segons les teves necessitats concretes.
-          </p>
+        <article class="panel course-card">
+          <img
+            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&amp;fit=crop&amp;w=900&q=80"
+            alt="Personalized one-to-one private English lesson"
+            class="course-photo"
+          />
+          <div class="course-body">
+            <span class="level-tag lvl-private" data-i18n="c7_tag">100% Personalitzat</span>
+            <h3 data-i18n="c7_title">Classes Particulars</h3>
+            <p data-i18n="c7_desc">
+              Sessions individuals a mida amb horari flexible, ritme propi i materials dissenyats segons les teves necessitats concretes.
+            </p>
+          </div>
         </article>
       </div>
     </section>
@@ -1124,7 +1187,7 @@
         feat_1_desc: "Sesiones activas con apoyo visual, juegos de rol y dinámicas reales para ganar fluidez sin memorizar listas interminables.",
         feat_2_title: "Explicaciones claras y sin dogmas",
         feat_2_desc: "Cuando hace falta aclarar una duda de gramática o la mecánica de un examen oficial, lo explicamos de forma directa para que lo entiendas al 100%.",
-        feat_3_title: "Profesores titulats y con experiencia",
+        feat_3_title: "Profesores titulados y con experiencia",
         feat_3_desc: "Docentes titulados y especializados en la enseñanza de inglés comunicativo y certificaciones oficiales, con seguimiento cercano de tu progreso.",
         courses_eyebrow: "Oferta formativa",
         courses_title: "Cursos adaptados a tu objetivo",
@@ -1143,9 +1206,9 @@
         c5_tag: "Profesional",
         c5_title: "Business English",
         c5_desc: "Correos electrónicos profesionales, llamadas, reuniones y presentaciones para comunicarte con naturalidad en entornos laborales internacionales.",
-        c6_tag: "Práctico · Multinivel",
+        c6_tag: "Práctico · Multinivell",
         c6_title: "Travel & Everyday English",
-        c6_desc: "Módulos prácticos para defenderte en aeropuertos, hoteles, restaurantes y situaciones cotidianas aunque empieces desde cero.",
+        c6_desc: "Módulos prácticos para defenderte en aeropuertos, hotels, restaurantes y situaciones cotidianas aunque empieces desde cero.",
         c7_tag: "100% Personalizado",
         c7_title: "Clases Particulares",
         c7_desc: "Sesiones individuales a medida con horario flexible, ritmo propio y materiales diseñados según tus necesidades concretas.",
@@ -1163,7 +1226,7 @@
         contact_info_desc: "Escriu-nos sense compromís per consultar horaris disponibles, grups per nivells, classes particulars o accés al Provo Lab.",
         ph_name: "Tu nombre...",
         ph_email: "Tu correo electrónico...",
-        ph_msg: "Cuéntanos qué buscas (nivel, edad, OTE, clases particulares, portal...)",
+        ph_msg: "Cuéntanos qué buscas (nivell, edad, OTE, clases particulares, portal...)",
         contact_send: "Enviar consulta →",
         contact_ok: "✓ ¡Gracias! Se ha preparado tu consulta.",
         footer_text: "Academia de Inglés Online"
