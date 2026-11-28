@@ -401,6 +401,27 @@
       height: 155px;
     }
 
+    .course-lab-logo-box {
+      width: 100%;
+      height: 155px;
+      background: linear-gradient(135deg, #002B5C 0%, #005A8D 60%, #0089A7 100%);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      text-decoration: none;
+    }
+
+    .course-lab-logo-box img {
+      max-height: 54px;
+      max-width: 82%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
     .about-body,
     .course-body {
       padding: 1.4rem 1.5rem 1.55rem;
@@ -453,6 +474,7 @@
     .lvl-business { background: #E0E7FF; color: #3730A3; }
     .lvl-travel { background: #FFEDD5; color: #C2410C; }
     .lvl-private { background: #FFE4E6; color: #BE123C; }
+    .lvl-lab { background: #CFFAFE; color: #0E7490; }
 
     /* Hall of Fame Carousel */
     .hof-nav-btns {
@@ -842,7 +864,7 @@
 
         <article class="panel about-card">
           <img
-            src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=900&q=80"
+            src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Clear notes and structured study"
             class="about-photo"
           />
@@ -856,7 +878,7 @@
 
         <article class="panel about-card">
           <img
-            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&q=80"
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Online teaching and guided support"
             class="about-photo"
           />
@@ -897,7 +919,7 @@
 
         <article class="panel course-card">
           <img
-            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=900&q=80"
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Teenagers studying and speaking together"
             class="course-photo"
           />
@@ -912,7 +934,7 @@
 
         <article class="panel course-card">
           <img
-            src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=900&q=80"
+            src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="General English and conversation group"
             class="course-photo"
           />
@@ -927,7 +949,7 @@
 
         <article class="panel course-card">
           <img
-            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=900&q=80"
+            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Oxford Test of English exam preparation"
             class="course-photo"
           />
@@ -942,104 +964,7 @@
 
         <article class="panel course-card">
           <img
-    <!-- Courses -->
-    <section id="courses" class="block">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow" data-i18n="courses_eyebrow">Oferta formativa</span>
-          <h2 data-i18n="courses_title">Cursos adaptats al teu objectiu</h2>
-        </div>
-      </div>
-
-      <style>
-        .course-lab-logo-box {
-          width: 100%;
-          height: 155px;
-          background: linear-gradient(135deg, #002B5C 0%, #005A8D 60%, #0089A7 100%);
-          border-bottom: 1px solid var(--border);
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          padding: 1.25rem;
-        }
-        .course-lab-logo-box img {
-          max-height: 54px;
-          max-width: 82%;
-          width: auto;
-          height: auto;
-          object-fit: contain;
-          display: block;
-        }
-        .lvl-lab {
-          background: #CFFAFE;
-          color: #0E7490;
-        }
-      </style>
-
-      <div class="courses-grid">
-        <article class="panel course-card">
-          <img
-            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
-            alt="Primary school kids learning English through play"
-            class="course-photo"
-          />
-          <div class="course-body">
-            <span class="level-tag lvl-kids" data-i18n="c1_tag">Primària · Kids</span>
-            <h3 data-i18n="c1_title">Primers passos amb joc i oïda</h3>
-            <p data-i18n="c1_desc">
-              Grups reduïts per a nens i nenes de primària amb cançons, fonètica, vocabulari visual i rutines orals naturals.
-            </p>
-          </div>
-        </article>
-
-        <article class="panel course-card">
-          <img
-            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80"
-            alt="Teenagers hanging out and talking together"
-            class="course-photo"
-          />
-          <div class="course-body">
-            <span class="level-tag lvl-teens" data-i18n="c2_tag">Secundària · Teens</span>
-            <h3 data-i18n="c2_title">Anglès per a joves</h3>
-            <p data-i18n="c2_desc">
-              Temes actuals, expressió oral real i consolidació de gramàtica perquè parlin anglès amb seguretat dins i fora de l'institut.
-            </p>
-          </div>
-        </article>
-
-        <article class="panel course-card">
-          <img
-            src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80"
-            alt="General English and conversation group"
-            class="course-photo"
-          />
-          <div class="course-body">
-            <span class="level-tag lvl-general" data-i18n="c3_tag">Joves i Adults · A1–C1</span>
-            <h3 data-i18n="c3_title">Anglès general i conversa</h3>
-            <p data-i18n="c3_desc">
-              Des de nivell inicial fins a avançat (A1–C1): millora la comprensió auditiva, amplia vocabulari i guanya fluïdesa real.
-            </p>
-          </div>
-        </article>
-
-        <article class="panel course-card">
-          <img
-            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
-            alt="Oxford Test of English exam preparation"
-            class="course-photo"
-          />
-          <div class="course-body">
-            <span class="level-tag lvl-ote" data-i18n="c4_tag">Certificació Oficial</span>
-            <h3 data-i18n="c4_title">Oxford Test of English</h3>
-            <p data-i18n="c4_desc">
-              Preparació específica per a l'examen oficial OTE (i OTE for Schools): estratègies pràctiques de Speaking, Writing, Reading i Listening.
-            </p>
-          </div>
-        </article>
-
-        <article class="panel course-card">
-          <img
-            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80"
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Business English team meeting and communication"
             class="course-photo"
           />
@@ -1054,7 +979,7 @@
 
         <article class="panel course-card">
           <img
-            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Travel and everyday English by airplane"
             class="course-photo"
           />
@@ -1069,7 +994,7 @@
 
         <article class="panel course-card">
           <img
-            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80"
+            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
             alt="Personalized one-to-one private English lesson"
             class="course-photo"
           />
@@ -1085,7 +1010,7 @@
         <article class="panel course-card">
           <a href="https://lab.provo.cat" class="course-lab-logo-box" title="Provo Lab">
             <img
-              src="https://i.postimg.cc/vBt4qH44/download.png"
+              src="./provo-lab.svg"
               alt="PROVO Lab"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
             />
@@ -1100,42 +1025,6 @@
           </div>
         </article>
       </div>
-
-      <script>
-        (function () {
-          const labCopy = {
-            ca: {
-              c8_tag: "Plataforma Interactiva",
-              c8_title: "Provo Lab",
-              c8_desc: "Lliçons interactives, àudios, reptes i gravació de veu per practicar anglès quan vulguis."
-            },
-            es: {
-              c8_tag: "Plataforma Interactiva",
-              c8_title: "Provo Lab",
-              c8_desc: "Lecciones interactivas, audios, retos y grabación de voz para practicar inglés cuando quieras."
-            },
-            en: {
-              c8_tag: "Interactive Platform",
-              c8_title: "Provo Lab",
-              c8_desc: "Interactive lessons, audio prompts, challenges, and voice recording to practice English anytime."
-            }
-          };
-
-          function syncLabCourseCard() {
-            const lang = localStorage.getItem('provoAcademyLang') || 'ca';
-            const dict = labCopy[lang] || labCopy.ca;
-            document.querySelectorAll('#courses [data-i18n]').forEach(el => {
-              const k = el.getAttribute('data-i18n');
-              if (dict[k]) el.textContent = dict[k];
-            });
-          }
-
-          syncLabCourseCard();
-          document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.addEventListener('click', () => setTimeout(syncLabCourseCard, 0));
-          });
-        })();
-      </script>
     </section>
 
     <!-- Hall of Fame (Sara, Lluc, Andrea First) -->
@@ -1295,6 +1184,9 @@
         c7_tag: "100% Personalitzat",
         c7_title: "Classes Particulars",
         c7_desc: "Sessions individuals a mida amb horari flexible, ritme propi i materials dissenyats segons les teves necessitats concretes.",
+        c8_tag: "Plataforma Interactiva",
+        c8_title: "Provo Lab",
+        c8_desc: "Lliçons interactives, àudios, reptes i gravació de veu per practicar anglès quan vulguis.",
         hof_eyebrow: "Resultats reals",
         hof_title: "Hall of Fame · Títols Oficials",
         hof_cert_prefix: "Certificat Oficial",
@@ -1357,27 +1249,30 @@
         c5_tag: "Profesional",
         c5_title: "Business English",
         c5_desc: "Correos electrónicos profesionales, llamadas, reuniones y presentaciones para comunicarte con naturalidad en entornos laborales internacionales.",
-        c6_tag: "Práctico · Multinivell",
+        c6_tag: "Práctico · Multinivel",
         c6_title: "Travel & Everyday English",
-        c6_desc: "Módulos prácticos para defenderte en aeropuertos, hotels, restaurantes y situaciones cotidianas aunque empieces desde cero.",
+        c6_desc: "Módulos prácticos para defenderte en aeropuertos, hoteles, restaurantes y situaciones cotidianas aunque empieces desde cero.",
         c7_tag: "100% Personalizado",
         c7_title: "Clases Particulares",
         c7_desc: "Sesiones individuales a medida con horario flexible, ritmo propio y materiales diseñados según tus necesidades concretas.",
+        c8_tag: "Plataforma Interactiva",
+        c8_title: "Provo Lab",
+        c8_desc: "Lecciones interactivas, audios, retos y grabación de voz para practicar inglés cuando quieras.",
         hof_eyebrow: "Resultados reales",
         hof_title: "Hall of Fame · Títulos Oficiales",
         hof_cert_prefix: "Certificado Oficial",
         banner_pill: "Herramienta interactiva PROVO",
         banner_title: "Entrena tu inglés en nuestro Portal de Estudio",
-        banner_desc: "Un entorno digital propio en inglés con lecciones interactivas multinivell, audios, retos y grabación de notes de veu per practicar al teu ritme (servei independent de les classes).",
+        banner_desc: "Un entorno digital propio en inglés con lecciones interactivas multinivel, audios, retos y grabación de notas de voz para practicar a tu ritmo (servicio independiente de las clases).",
         banner_btn: "Acceder al Portal de Estudio →",
         banner_btn_info: "Solicitar acceso",
         contact_eyebrow: "Hablemos",
         contact_title: "¿Quieres saber qué curso u horario encaja contigo?",
-        contact_info_title: "Classes online en directe i flexibles",
-        contact_info_desc: "Escriu-nos sense compromís per consultar horaris disponibles, grups per nivells, classes particulars o accés al Provo Lab.",
+        contact_info_title: "Clases online en directo y flexibles",
+        contact_info_desc: "Escríbenos sin compromiso para consultar horarios disponibles, grupos por niveles, classes particulares o acceso al Provo Lab.",
         ph_name: "Tu nombre...",
         ph_email: "Tu correo electrónico...",
-        ph_msg: "Cuéntanos qué buscas (nivell, edad, OTE, clases particulares, portal...)",
+        ph_msg: "Cuéntanos qué buscas (nivel, edad, OTE, clases particulares, portal...)",
         contact_send: "Enviar consulta →",
         contact_ok: "✓ ¡Gracias! Se ha preparado tu consulta.",
         footer_text: "Academia de Inglés Online"
@@ -1431,6 +1326,9 @@
         c7_tag: "100% Tailored",
         c7_title: "One-to-One Private Lessons",
         c7_desc: "Individual lessons with flexible scheduling, personalized pacing, and materials designed around your exact goals.",
+        c8_tag: "Interactive Platform",
+        c8_title: "Provo Lab",
+        c8_desc: "Interactive lessons, audio prompts, challenges, and voice recording to practice English anytime.",
         hof_eyebrow: "Proven Results",
         hof_title: "Hall of Fame · Official Certificates",
         hof_cert_prefix: "Official Certificate",
