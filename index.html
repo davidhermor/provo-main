@@ -1476,17 +1476,47 @@
       themeBtn.textContent = dark ? '☀️' : '🌙';
     });
 
-    // Contact Form Handler
-    document.getElementById('contactForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('cName').value.trim();
-      const email = document.getElementById('cEmail').value.trim();
-      const msg = document.getElementById('cMsg').value.trim();
-      document.getElementById('contactFeedback').textContent = I18N[currentLang].contact_ok;
-      const subject = encodeURIComponent(`PROVO Consulta · ${name}`);
-      const body = encodeURIComponent(`Nom: ${name}\nEmail: ${email}\n\n${msg}`);
-      window.location.href = `mailto:info@provo.cat?subject=${subject}&body=${body}`;
+// Contact Form Handler (envío directo vía FormSubmit)
+document.getElementById('contactForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name = document.getElementById('cName').value.trim();
+  const email = document.getElementById('cEmail').value.trim();
+  const msg = document.getElementById('cMsg').value.trim();
+  const feedback = document.getElementById('contactFeedback');
+  const submitBtn = e.target.querySelector('button[type="submit"]');
+
+  if (submitBtn) submitBtn.disabled = true;
+  feedback.textContent = '...';
+
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/info@provo.cat', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        message: msg,
+        _subject: `PROVO Consulta · ${name}`,
+        _replyto: email,
+        _template: 'table'
+      })
     });
+
+    if (res.ok) {
+      feedback.textContent = I18N[currentLang].contact_ok;
+      e.target.reset();
+    } else {
+      feedback.textContent = 'Error sending message. Please try again.';
+    }
+  } catch (err) {
+    feedback.textContent = 'Connection error. Please try again.';
+  } finally {
+    if (submitBtn) submitBtn.disabled = false;
+  }
+});
 
     // Init
     applyLanguage(currentLang);
